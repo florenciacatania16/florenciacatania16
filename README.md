@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Florencia 
+# ¡Hola! Soy Florencia
 
 Soy estudiante de secundaria técnica en la especialidad de Electrónica, con interés en la programación y el desarrollo de software.
 
