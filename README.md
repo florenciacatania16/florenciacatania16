@@ -43,13 +43,11 @@ Proyecto académico individual desarrollado con Arduino Nano, C++ y un sensor in
 
 El sistema permite controlar la apertura y el cierre del casco mediante la detección de proximidad de la mano, sin necesidad de contacto físico.
 
-### KIRA — Mano robótica
+### Sitio web - Vicenta
 
-Proyecto académico grupal que consiste en una mano robótica controlada mediante un guante, capaz de estimar la fuerza en newtons que ejerce cada dedo de la mano robótica al agarrar un objeto.
+Proyecto de desarrollo web personal.
 
-El sistema permite visualizar las mediciones en una pantalla incorporada en la base y en un panel web.
-
-Me encargué del armado y conexionado de placas electrónicas y de la implementación, con asistencia de IA, de un panel web para consultar las mediciones, visualizar el historial de pruebas, comparar resultados mediante gráficos y exportar registros a Excel.
+[Ver repositorio](https://github.com/florenciacatania16/Vicenta-Viandas-Catering)
 
 ## Actualmente
 
